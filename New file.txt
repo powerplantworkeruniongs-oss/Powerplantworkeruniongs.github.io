@@ -1,0 +1,99 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Power Plant Worker Union Goindwal Sahib</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f5f5f5; }
+        header { background:#b30000; color:white; padding:20px; text-align:center; }
+        section { padding:20px; }
+        h2 { color:#b30000; }
+        .card { background:white; padding:20px; margin:15px 0; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1); }
+        ul { line-height:1.7; }
+        footer { text-align:center; padding:15px; background:#222; color:white; margin-top:20px; }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Power Plant Worker Union Goindwal Sahib</h1>
+    <p>Official Website</p>
+</header><section>
+    <div class="card">
+        <h2>ਸਾਡਾ ਮਿਸ਼ਨ</h2>
+        <ul>
+            <li>ਪੱਕਾ ਰੋਜ਼ਗਾਰ ਦੀ ਮੰਗ</li>
+            <li>ਵਰਕਰਾ ਦੀ ਸੁਰੱਖਿਆ</li>
+            <li>ਸੇਵਾ ਮੁਕਤੀ ਤੋਂ ਬਾਅਦ ਪੈਨਸ਼ਨ ਦੀ ਮੰਗ</li>
+            <li>ਸਿਹਤ ਬੀਮਾ</li>
+        </ul>
+    </div><div class="card">
+    <h2>Departments Covered</h2>
+    <ul>
+        <li>Electrical</li>
+        <li>C&I</li>
+        <li>Maintenance</li>
+        <li>Mechanical</li>
+        <li>Operation</li>
+        <li>Housekeeping</li>
+        <li>Horticulture</li>
+        <li>Fire department</li>
+        <li>Civil</li>
+        <li>Hospitality</li>
+    </ul>
+</div>
+
+
+<div class="card">
+    <h2>Area Covered</h2>
+    <ul>
+        <li>CHP</li>
+        <li>AHP</li>
+        <li>Main Plant</li>
+        <li>BOP</li>
+    </ul>
+</div>
+
+
+</section><footer>
+    Power Plant Worker Union Goindwal Sahib © 2025
+</footer> <!-- About Us Section --> <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>Power Plant Worker Union Goindwal Sahib (PPWU) works for workers’ rights, safety, job security, and welfare across all departments of the plant.</p>
+  </section> <!-- Gallery Section --> <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <p>Images and achievements gallery will be displayed here.</p>
+  </section> <!-- News & Updates Section --> <section id="news" class="section">
+    <h2>News & Updates</h2>
+    <ul>
+      <li>Latest union announcements will appear here.</li>
+    </ul>
+  </section> <!-- Membership Form Section --> <section id="membership" class="section">
+    <h2>Membership Form</h2>
+    <form>
+      <label>Name:</label><br>
+      <input type="text" required><br><label>Father's Name:</label><br>
+  <input type="text" required><br>
+
+
+  <label>Department:</label><br>
+  <input type="text"><br>
+
+
+  <label>Mobile No:</label><br>
+  <input type="text" required><br>
+
+
+  <label>Village/Address:</label><br>
+  <input type="text"><br><br>
+
+
+  <button type="submit">Submit</button>
+</form>
+
+
+  </section> <!-- Contact Section --> <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: powerplantworkeruniongs@gmail.com</p>
+    <p>Phone: 9463115850</p>
+  </section></body>
+</html>
